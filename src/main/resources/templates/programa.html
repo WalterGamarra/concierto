@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Programa del Concierto</title>
+    <link rel="stylesheet" th:href="@{/css/programa.css}"/>
+</head>
+<body>
+
+<div class="programa-container">
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <p class="orquesta">Orquesta Sinfónica de Tucumán</p>
+        <h1 class="titulo-concierto">Concierto de Temporada</h1>
+        <p class="fecha">Viernes 4 de julio de 2025 — 20:00 hs</p>
+        <p class="lugar">Teatro San Martín</p>
+        <p class="director">Director: <strong>Nombre del Director</strong></p>
+    </header>
+
+    <div class="separador"></div>
+
+    <!-- OBRAS -->
+    <main class="obras">
+
+        <article class="obra">
+            <div class="obra-header">
+                <span class="compositor">Ludwig van Beethoven</span>
+                <span class="duracion">~30 min</span>
+            </div>
+            <h2 class="obra-titulo">Sinfonía N.° 5 en do menor, Op. 67</h2>
+            <ul class="movimientos">
+                <li>I. Allegro con brio</li>
+                <li>II. Andante con moto</li>
+                <li>III. Scherzo: Allegro</li>
+                <li>IV. Allegro</li>
+            </ul>
+        </article>
+
+        <div class="separador-obra"></div>
+
+        <!-- INTERVALO -->
+        <div class="intervalo">— Intervalo —</div>
+
+        <div class="separador-obra"></div>
+
+        <article class="obra">
+            <div class="obra-header">
+                <span class="compositor">Maurice Ravel</span>
+                <span class="duracion">~16 min</span>
+            </div>
+            <h2 class="obra-titulo">Bolero</h2>
+            <ul class="movimientos">
+                <li>Tempo di Bolero, moderato assai</li>
+            </ul>
+        </article>
+
+    </main>
+
+    <div class="separador"></div>
+
+    <!-- PIE -->
+    <footer class="pie">
+        <p>Gracias por acompañarnos esta noche</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
